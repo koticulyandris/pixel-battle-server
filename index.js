@@ -9,7 +9,7 @@ app.use(cors());
 const server = http.createServer(app);
 const io = new Server(server, { cors: { origin: "*" } });
 
-const SIZE = 50;
+const SIZE = 100;
 let canvas = Array(SIZE).fill().map(() =>
   Array(SIZE).fill({ color: "#FFFFFF", userId: null })
 );
